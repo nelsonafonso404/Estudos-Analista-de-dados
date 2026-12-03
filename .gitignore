@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados locais e arquivos grandes (avalie antes de versionar)
+*.log
+.DS_Store
+Thumbs.db
+
+# Configurações locais
+.vscode/
