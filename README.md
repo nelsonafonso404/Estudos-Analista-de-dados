@@ -1,6 +1,7 @@
 # Jornada de Aprendizado — Análise de Dados
 
-Repositório dedicado ao meu desenvolvimento em Análise de Dados, com foco nas tecnologias solicitadas para a vaga que estou estudando.
+Repositório dedicado ao meu desenvolvimento em Análise de Dados
+
 
 ## Objetivos
 
